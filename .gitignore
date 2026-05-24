@@ -1,0 +1,12 @@
+venv/
+.venv/
+
+__pycache__/
+*.pyc
+
+indexes/
+*.pkl
+
+data/raw/pdfs/
+data/processed/
+
